@@ -12,7 +12,7 @@ I value practical engineering over hype: writing clean, reliable code, exploring
 
 **Programming Languages & Web Technologies**
 
-[![My Skills](https://skillicons.dev/icons?i=py,java,rust,cpp,go,ts,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,java,rust,cpp,r,go,ts,html,css)](https://skillicons.dev)
 
 **AI, Machine Learning & Data Science**
 
