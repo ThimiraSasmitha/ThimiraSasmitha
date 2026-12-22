@@ -1,60 +1,33 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=thimirasasmitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4" alt="thimirasasmitha hero visual" />
-</p>
-
-<p align="center"><b>Sasmitha Rathnamalala</b> · Data engineer · AI systems engineer<br/><sub>AI and Data Engineering undergraduate</sub></p>
-
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=thimirasasmitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4" alt="thimirasasmitha projects visual" />
-</p>
-</details>
-
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=thimirasasmitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4" alt="thimirasasmitha stack visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>5</b> public repositories, <b>2</b> stars, <b>432</b> contributions in the last year, a longest streak of <b>8</b> days and <b>4</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=thimirasasmitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4" alt="thimirasasmitha stats visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=thimirasasmitha&theme=neon" alt="thimirasasmitha contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sasmitha-rathnamalala/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<p>
+  <a href="https://github.com/thimirasasmitha">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=thimirasasmitha&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=thimirasasmitha&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4&amp;mode=light" alt="thimirasasmitha — Architectural Blueprint CAD" width="100%"></picture>
   </a>
 </p>
 
-</details>
+<p>
+  <a href="https://github.com/thimirasasmitha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thimirasasmitha&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thimirasasmitha&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@thimirasasmitha" height="32"></picture></a>
+  <a href="https://github.com/ThimiraSasmitha/Netflix_Data_Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thimirasasmitha&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Netflix_Data_Analysis&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thimirasasmitha&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Netflix_Data_Analysis&amp;mode=light" alt="Netflix_Data_Analysis" height="32"></picture></a>
+  <a href="https://github.com/thimirasasmitha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thimirasasmitha&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thimirasasmitha&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<p align="center"><sub>Sasmitha Rathnamalala · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=thimirasasmitha&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=thimirasasmitha&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/ThimiraSasmitha/Netflix_Data_Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=0&amp;r=Netflix_Data_Analysis&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=0&amp;r=Netflix_Data_Analysis&amp;mode=light" alt="Netflix_Data_Analysis" width="49%"></picture></a>&nbsp;<a href="https://github.com/ThimiraSasmitha/neuralgraph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=1&amp;r=neuralgraph&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=1&amp;r=neuralgraph&amp;mode=light" alt="neuralgraph" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/ThimiraSasmitha/credit-card-validator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=2&amp;r=credit-card-validator&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=2&amp;r=credit-card-validator&amp;mode=light" alt="credit-card-validator" width="49%"></picture></a>&nbsp;<a href="https://github.com/ThimiraSasmitha/ml-learning-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=3&amp;r=ml-learning-notes&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thimirasasmitha&amp;skin=blueprint-cad&amp;i=3&amp;r=ml-learning-notes&amp;mode=light" alt="ml-learning-notes" width="49%"></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=thimirasasmitha&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=thimirasasmitha&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/thimirasasmitha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=thimirasasmitha&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=thimirasasmitha&amp;skin=blueprint-cad&amp;mode=light" alt="thimirasasmitha's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
