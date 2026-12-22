@@ -4,8 +4,6 @@
 
 <p align="center"><b>Sasmitha Rathnamalala</b> · AI systems engineer<br/><sub>AI and Data Engineering undergraduate</sub></p>
 
-<p align="center"><a href="https://github.com/thimirasasmitha">GitHub</a></p>
-
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
