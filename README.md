@@ -2,7 +2,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=thimirasasmitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4" alt="thimirasasmitha hero visual" />
 </p>
 
-<p align="center"><b>Sasmitha Rathnamalala</b> · Backend or systems engineer<br/><sub>AI and Data Engineering undergraduate</sub></p>
+<p align="center"><b>Sasmitha Rathnamalala</b> · AI systems engineer<br/><sub>AI and Data Engineering undergraduate</sub></p>
 
 <p align="center"><a href="https://github.com/thimirasasmitha">GitHub</a></p>
 
