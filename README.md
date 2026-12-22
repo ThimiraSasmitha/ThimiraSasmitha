@@ -51,7 +51,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sasmitha-rathnamalala/" target="_blank">
-    <img src="https://www.gitskins.com/api/section/social?username=thimirasasmitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80465193%3Fu%3D4bb8df4e8da2eb75dd73667d6e7d31230fae70e7%26v%3D4" alt="thimirasasmitha social visual" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
