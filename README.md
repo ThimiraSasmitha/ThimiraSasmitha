@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ Hi.</em></em>
+<pre><code>Hi! I'm just trying to build my own stuff.</code></pre>
 
 ## 📊 GitHub Stats
 <p align="center">
