@@ -1,6 +1,6 @@
 <h1>Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sasmitha</h1>
 
-<img src="https://i.pinimg.com/originals/11/42/65/114265f662ffeeeb65cf982dc0a54e6a.gif" alt="Banner" width="100%" />
+<img src="https://i.pinimg.com/originals/b4/53/c8/b453c862745f1af4fac41d40dd862996.gif" alt="Banner" width="100%" />
 
 `Hi! I'm just trying to build my own stuff.`
 
