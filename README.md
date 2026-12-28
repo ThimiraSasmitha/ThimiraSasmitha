@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/b4/53/c8/b453c862745f1af4fac41d40dd862996.gif" alt="Banner" width="100%" />
 
 `Hi! I'm an AI and Data Engineering undergraduate student.
- I'm just trying to build my own stuff.`
+Just trying to build my own stuff :)`
 
 <details>
   <summary>📊 GitHub Stats</summary>
