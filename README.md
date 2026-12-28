@@ -1,6 +1,6 @@
 <h1>Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sasmitha</h1>
 
-<img src="https://i.pinimg.com/originals/b4/53/c8/b453c862745f1af4fac41d40dd862996.gif" alt="Banner" width="100%" />
+<img src="https://i.pinimg.com/1200x/be/6d/a2/be6da2de5e2292d609a91be25dc35f31.jpg" alt="Banner" width="100%" />
 
 `Hi! I'm an AI and Data Engineering undergraduate student.
 Just trying to build my own stuff :)`
